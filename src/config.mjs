@@ -1,0 +1,18 @@
+// Optional assets: place files under public/ and use a root-relative URL.
+// Leave null to omit the photo / download link without a broken placeholder.
+export const profile = {
+  name: '김서완',
+  firstName: 'Seowan',
+  lastName: 'Kim',
+  email: 'swank0920@gmail.com',
+  portrait: '/profile.jpg',
+  resume: null,
+};
+
+export const projects = [
+  { slug: 'busan-port', shortTitle: '부산항, 모두에게 열리다.', category: 'Research · Policy Proposal', year: '2026', theme: 'port', award: '항만혁신 국민제안 공모전 대상', label: '접근성 정보 표준공개제' },
+  { slug: 'book-reviews', shortTitle: '책을 고르는 더 쉬운 방법.', category: 'AI · Web Development', year: '2026', theme: 'books', award: '', label: '책 평점·리뷰 요약 웹사이트' },
+  { slug: 'job-data', shortTitle: '데이터로 읽는 근로조건.', category: 'Data Collection · Analysis', year: '2026', theme: 'data', award: '', label: '적정 임금 예측·다국어 근로조건 진단' },
+  { slug: 'eatgo', shortTitle: '시장의 즐거움을 잇고.', category: 'Service Planning · Business', year: '2025', theme: 'eatgo', award: '창업아이디어 경진대회 최우수상', label: 'EATGO · 전통시장 관광 서비스 기획' },
+];
+

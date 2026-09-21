@@ -1,0 +1,16 @@
+{
+  "name": "seowan-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "김서완의 AI 서비스 기획 · 데이터 포트폴리오",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs --production",
+    "check": "node scripts/check.mjs && node scripts/check-clock.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
