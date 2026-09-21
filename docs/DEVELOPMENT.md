@@ -46,7 +46,7 @@ GitHub 저장소: [swsw11/wan_portfolio](https://github.com/swsw11/wan_portfolio
 - `content/portfolio.md`: 제공된 전체 콘텐츠. 기존 2단계/3단계 제목 구조를 유지해 수정합니다. HTML 주석은 빌드에서 제외됩니다.
 - `src/config.mjs`: 이름, 이메일, 프로젝트 경로·짧은 제목, 선택적 사진·이력서 경로.
 - `src/style.css`: 색상·크기·배치·반응형 스타일.
-- `src/artwork.mjs`: 프로젝트 개요용 그래픽. 실제 프로젝트 화면이나 수상 증빙이 아닙니다.
+- `src/artwork.mjs`: 프로젝트 표지. 근로조건은 공식 팀 연구 포스터, EATGO는 발표자료 3쪽을 사용합니다. 나머지 두 표지는 프로젝트 개요 그래픽입니다.
 - `src/app.js`: 현재 섹션 표시, 진행점, 등장 효과, 이메일 복사.
 - `src/clock.js`: 방문자 시간대, 초 단위 시계, 선택적 현재 위치 연동.
 - `scripts/build.mjs`: 메인과 프로젝트 상세 페이지를 만드는 빌드.
@@ -56,7 +56,7 @@ GitHub 저장소: [swsw11/wan_portfolio](https://github.com/swsw11/wan_portfolio
 
 ### 사진과 이력서 추가
 
-사용자가 제공한 증명사진을 `public/profile.jpg`로 적용했습니다. 사진은 원본 비율로 표시합니다. 이력서 PDF는 아직 연결하지 않아 다운로드 버튼을 노출하지 않았으며, 프로젝트 표지는 편집용 개요 그래픽입니다.
+사용자가 제공한 증명사진을 `public/profile.jpg`로 적용했습니다. 사진은 원본 비율로 표시합니다. 이력서 PDF는 아직 연결하지 않아 다운로드 버튼을 노출하지 않았으며, 프로젝트 표지는 실제 자료 이미지와 개요 그래픽으로 구성합니다.
 
 사진을 교체하려면 `public/profile.jpg`를 교체하세요. 이력서 다운로드를 추가하려면 `public/resume.pdf`를 넣고 `src/config.mjs`의 `resume` 값을 아래처럼 설정하세요.
 
@@ -115,3 +115,11 @@ PDF는 새 탭에서 열고, HWPX는 원본 파일을 다운로드합니다. `pu
 위치 연결 중 이동을 감지하고, 조회는 최대 1분에 한 번으로 제한합니다. 정지 시 위치 콜백이 들어오면 15분 이후 재확인합니다. 백그라운드 탭에서는 위치 추적을 중지하고 돌아오면 재개합니다. 이 탭의 연결 동의만 sessionStorage에 보관하며 좌표나 이동 이력을 저장하지 않습니다. **연결 해제**로 중지할 수 있습니다. 권한 거부, 위치 오류, 외부 서비스 실패 시 기기 시간대로 복귀합니다. 실제 위치는 HTTPS 또는 localhost와 위치 권한이 필요하며, 외부 도시 조회 서비스 가용성에 영향을 받습니다.
 
 시계 검증: `npm run check`에 날짜 경계·초 단위 갱신·기기 시간대 변경·권한 거부·서비스 오류·연결 해제·백그라운드 중지 검사를 포함했습니다. 위치 처리 검사는 가상 응답으로 수행했으며, 실제 사용자 좌표를 전송하는 현장 검증은 수행하지 않았습니다.
+
+## 프로젝트 이미지 출처
+
+- `public/images/eatgo-overview.webp`: 제공된 `Eatgo.pdf` 3쪽, 사업 개요 페이지.
+- `public/images/job-poster.webp`: [공식 아카이브](https://aibootcamp.bufs.ac.kr/archive/projects/2026-agent-04)의 [4조 연구 포스터](https://aibootcamp.bufs.ac.kr/api/archive-file/27). 팀 산출물이며, 출처는 부산외국어대학교 AI부트캠프사업단입니다.
+- 두 이미지는 문서 페이지를 렌더링한 것으로, PDF 원본은 수정하지 않았습니다.
+
+Experience와 수상은 골목상권 마케터즈 → 창업경진대회 → 항만혁신 국민제안 순서입니다. Works에서는 EATGO를 먼저, 항만 제안을 마지막에 표시합니다. `src/config.mjs`의 프로젝트 순서와 `content/portfolio.md`의 주요 프로젝트 순서를 일치시켜야 합니다.
