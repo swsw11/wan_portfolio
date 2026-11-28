@@ -17,7 +17,7 @@ async function filesUnder(directory) {
 }
 const files = await filesUnder(output);
 const pages = files.filter(file=>file.endsWith('.html'));
-assert.equal(pages.length, 6, 'Home, four project pages, and 404 must be built.');
+assert.equal(pages.length, 7, 'Home, five project pages, and 404 must be built.');
 for(const file of pages) {
   const html = await readFile(file,'utf8');
   assert.equal((html.match(/<h1[ >]/g)||[]).length,1, `${file}: exactly one h1`);

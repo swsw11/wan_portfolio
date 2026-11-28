@@ -39,7 +39,7 @@ git push -u origin main
 
 [Git 연동 공식 안내](https://vercel.com/docs/git) · [프로젝트 설정 공식 안내](https://vercel.com/docs/project-configuration)
 
-GitHub 저장소: [swsw11/wan_portfolio](https://github.com/swsw11/wan_portfolio). Vercel 계정의 실제 배포는 아직 수행하지 않았습니다.
+[GitHub 저장소](https://github.com/swsw11/wan_portfolio)의 `main` 브랜치에 푸시하면 Vercel이 [운영 사이트](https://wan-portfolio-two.vercel.app)를 배포합니다.
 
 ## 콘텐츠 수정
 
@@ -74,6 +74,7 @@ resume: '/resume.pdf',
 - `/projects/book-reviews/`: 책 평점·리뷰 요약
 - `/projects/job-data/`: 채용공고 데이터 프로젝트
 - `/projects/eatgo/`: EATGO 서비스 기획
+- `/projects/resense-ai/`에서 Microsoft의 산업자원 순환 과제를 다룬 Re:Sense AI 에이전트 데모를 소개합니다.
 - `/404.html`: 오류 페이지
 
 주요 콘텐츠와 상세 페이지 이동은 JavaScript 없이도 작동합니다. 모바일에서는 1열로 바뀌며, 큰 표는 표 영역 안에서 스크롤합니다. 운영체제의 동작 줄이기 설정을 존중합니다. 이메일 복사는 HTTPS 또는 localhost에서 사용 가능하며, 권한 오류 시 복사할 주소를 안내합니다. 연락처의 이메일 링크는 기본 메일 앱을 엽니다.
@@ -84,12 +85,11 @@ resume: '/resume.pdf',
 
 ## 확인한 항목
 
-- 메인·프로젝트 상세 4개·404 페이지 생성 및 내부 링크·자산 경로 검사 통과.
+- 메인·프로젝트 상세 5개·404 페이지 생성 및 내부 링크·자산 경로 검사 통과.
 - 원문 각 섹션과 프로젝트 본문 누락 검사 통과.
 - 브라우저에서 너비 320 / 390 / 768 / 1440px의 페이지 가로 넘침 없음.
 - 프로젝트 상세 이동, 교과 프로젝트 펼치기, 이메일 복사 확인.
 - 브라우저 경고·오류 없음. 로컬 HTTP에서 정상 페이지 200, 없는 경로 404 확인.
-- 실제 Vercel 배포는 아직 수행하지 않았으므로 배포 환경 검증은 포함하지 않음.
 
 
 ## 연결한 프로젝트 자료
@@ -122,4 +122,4 @@ PDF는 새 탭에서 열고, HWPX는 원본 파일을 다운로드합니다. `pu
 - `public/images/job-poster.webp`: [공식 아카이브](https://aibootcamp.bufs.ac.kr/archive/projects/2026-agent-04)의 [4조 연구 포스터](https://aibootcamp.bufs.ac.kr/api/archive-file/27). 팀 산출물이며, 출처는 부산외국어대학교 AI부트캠프사업단입니다.
 - 두 이미지는 문서 페이지를 렌더링한 것으로, PDF 원본은 수정하지 않았습니다.
 
-Experience와 수상은 골목상권 마케터즈 → 창업경진대회 → 항만혁신 국민제안 순서입니다. Works에서는 EATGO를 먼저, 항만 제안을 마지막에 표시합니다. `src/config.mjs`의 프로젝트 순서와 `content/portfolio.md`의 주요 프로젝트 순서를 일치시켜야 합니다.
+Experience와 Works의 첫 항목은 Re:Sense AI입니다. 그다음 항목은 각각 골목상권 마케터즈와 EATGO입니다. `src/config.mjs`의 프로젝트 순서와 `content/portfolio.md`의 주요 프로젝트 순서를 일치시켜야 합니다.
