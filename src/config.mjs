@@ -5,6 +5,7 @@ export const profile = {
   firstName: 'Seowan',
   lastName: 'Kim',
   email: 'swank0920@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/%EC%84%9C%EC%99%84-%EA%B9%80-784b2b451/',
   portrait: '/profile.jpg',
   resume: null,
 };
