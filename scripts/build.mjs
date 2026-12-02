@@ -46,9 +46,9 @@ export async function build() {
   const tagline = intro.find(x=>x.startsWith('> ')).slice(2);
   const strengths = sections(get('경험으로 보여주는 강점'),3).entries;
   const strengthMeta = [
-    { symbol: 'build', mark: '{&nbsp;}', label: 'Re:Sense AI · 팀장 · 기획·개발 총괄 · 2026', result: '참여기업 대표상 (Microsoft 트랙)' },
+    { symbol: 'build', mark: '{&nbsp;}', label: 'Re:Sense AI · 팀장 · 기획·개발 총괄 · 2026', result: projects.find(project => project.slug === 'resense-ai').award },
     { symbol: 'marketing', mark: '↗', label: '골목상권 마케터즈 · 2025', result: '부산경제진흥원장상 · 홍보 기획·영상 제작' },
-    { symbol: 'strategy', mark: '↗', label: '창업경진대회 · EATGO · 2025', result: '창업아이디어 경진대회 최우수상 · EATGO 팀장' },
+    { symbol: 'strategy', mark: '↗', label: '창업경진대회 · EATGO · 2025', result: `${projects.find(project => project.slug === 'eatgo').award} · EATGO 팀장` },
     { symbol: 'research', mark: '<span></span><span></span><span></span>', label: '항만혁신 국민제안 · 2026', result: '항만혁신 국민제안 공모전 대상' },
     { symbol: 'build', mark: '{&nbsp;}', label: 'BUILDING & LEARNING', result: '웹사이트 제작 · 데이터 수집·분석·전처리' },
   ];
