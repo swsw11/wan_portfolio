@@ -3,12 +3,13 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "김서완의 AI 서비스 기획 · 데이터 포트폴리오",
+  "description": "김서완의 경영학 · AI에이전트개발 포트폴리오",
   "scripts": {
     "dev": "node scripts/serve.mjs",
-    "build": "node scripts/build.mjs",
+    "build": "python3 -B scripts/render.py && node scripts/check-site.mjs",
     "preview": "node scripts/serve.mjs --production",
-    "check": "node scripts/check.mjs && node scripts/check-clock.mjs"
+    "check": "node scripts/check-site.mjs",
+    "check:legacy": "node scripts/check.mjs && node scripts/check-clock.mjs"
   },
   "engines": {
     "node": ">=22"
